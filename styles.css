@@ -41,6 +41,89 @@ img {
   display: block;
 }
 
+.portrait {
+  object-fit: cover;
+  border-radius: 16px;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Hero backdrop */
+.hero-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  border-radius: 16px;
+}
+.hero-backdrop img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.3;
+  transform: scale(1.15);
+}
+
+/* About page banner */
+.about-banner {
+  width: 100%;
+  height: 24rem;
+  overflow: hidden;
+  border-radius: var(--radius);
+  margin-bottom: 2rem;
+}
+.about-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Service card media */
+.service-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 1rem;
+  border: 1px solid var(--line);
+  margin-bottom: 1rem;
+}
+.service-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Workshop card media */
+.workshop-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 1rem;
+  border: 1px solid var(--line);
+  margin-bottom: 1rem;
+}
+.workshop-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Reflection card media */
+.reflection-media {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: 1rem;
+  border: 1px solid var(--line);
+  margin-bottom: 1rem;
+}
+.reflection-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 button,
 input,
 select,
@@ -368,6 +451,10 @@ h3 {
   object-fit: cover;
   border-radius: 1.5rem;
 }
+.hero-media .portrait {
+  height: auto;
+  border-radius: 16px;
+}
 
 .services {
   background: var(--paper);
@@ -443,6 +530,9 @@ h3 {
   height: min(68vh, 560px);
   object-fit: cover;
   border-radius: var(--radius);
+}
+.about-media .portrait {
+  height: auto;
 }
 
 .role {
@@ -1356,6 +1446,19 @@ address {
 .reflection-card p {
   margin: 0 0 1rem;
   font-size: 0.98rem;
+}
+
+/* Contact image */
+.contact-image {
+  border-radius: 1rem;
+  border: 1px solid var(--line);
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+.contact-image img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
 }
 
 /* Contact quick links */
