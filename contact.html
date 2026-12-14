@@ -205,6 +205,66 @@
         </ul>
       </div>
     </section>
+
+    <section class="section space-section" aria-labelledby="space-heading">
+      <div class="wrap">
+        <div class="section-intro">
+          <p class="eyebrow">The office</p>
+          <h2 id="space-heading">Our Space</h2>
+          <p class="lede">The Longwood office, waiting areas, and rooms in the building. Select a photo to enlarge it.</p>
+        </div>
+        <ul class="space-gallery">
+          <li>
+            <button type="button" class="gallery-item" data-caption="Sign for The Retreat Mediation and Conference Center">
+              <img src="images/retreat-sign.jpg" alt="A sign reading The Retreat Mediation and Conference Center, with a large white orchid across the lower half." width="1079" height="810" loading="lazy">
+              <span class="gallery-caption">The Retreat sign</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="gallery-item" data-caption="Lobby with a crystal chandelier and twin staircases">
+              <img src="images/building-lobby-chandelier.jpg" alt="Building lobby with a crystal chandelier, dark wood floors, and a staircase on each side." width="1079" height="1440" loading="lazy">
+              <span class="gallery-caption">Lobby and staircases</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="gallery-item" data-caption="Red chairs beside the staircase">
+              <img src="images/stair-red-chairs.jpg" alt="Two red patterned armchairs and a wooden chest of drawers beneath a staircase." width="1079" height="810" loading="lazy">
+              <span class="gallery-caption">Red chairs by the stairs</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="gallery-item" data-caption="Waiting area with a cream sofa">
+              <img src="images/waiting-room-cream-sofa.jpg" alt="Waiting area with a cream sofa, matching armchairs, a wood coffee table, and a large window looking onto trees." width="1079" height="1442" loading="lazy">
+              <span class="gallery-caption">Waiting area, cream sofa</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="gallery-item" data-caption="Waiting area with blue chairs">
+              <img src="images/waiting-room-blue-chairs.jpg" alt="Waiting area with blue wingback chairs, a patterned sofa, and a window onto greenery." width="1079" height="1442" loading="lazy">
+              <span class="gallery-caption">Waiting area, blue chairs</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="gallery-item" data-caption="Conference room">
+              <img src="images/conference-room.jpg" alt="Conference room with a long polished wood table and pink upholstered chairs." width="1079" height="1440" loading="lazy">
+              <span class="gallery-caption">Conference room</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="gallery-item" data-caption="Therapy office with a chair and orchids">
+              <img src="images/office-chair-orchids.jpg" alt="Therapy office with a beige chair, orchids on a glass table, a sunburst mirror, and a large plant." width="1079" height="1440" loading="lazy">
+              <span class="gallery-caption">Office chair and orchids</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="gallery-item" data-caption="Therapy office with a sofa">
+              <img src="images/office-sofa.jpg" alt="Therapy office with a brown sectional sofa, a glass coffee table, and windows with white blinds." width="1079" height="1440" loading="lazy">
+              <span class="gallery-caption">Office sofa</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -241,6 +301,14 @@
       <p>Nature photography via Unsplash.</p>
     </div>
   </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption">
+    <form method="dialog">
+      <button class="lightbox-close" type="submit" aria-label="Close photo"><span aria-hidden="true">&times;</span></button>
+    </form>
+    <img id="lightbox-img" alt="">
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </dialog>
 
   <script src="script.js" defer></script>
 </body>
