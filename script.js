@@ -170,4 +170,23 @@
       document.getElementById("name").focus();
     });
   }
+
+  const lightbox = document.getElementById("lightbox");
+  if (lightbox && typeof lightbox.showModal === "function") {
+    const lightboxImg = document.getElementById("lightbox-img");
+    const lightboxCaption = document.getElementById("lightbox-caption");
+    document.querySelectorAll(".gallery-item").forEach(function (button) {
+      button.addEventListener("click", function () {
+        const source = button.querySelector("img");
+        if (!source || !lightboxImg || !lightboxCaption) return;
+        lightboxImg.src = source.src;
+        lightboxImg.alt = source.alt;
+        lightboxCaption.textContent = button.getAttribute("data-caption") || source.alt;
+        lightbox.showModal();
+      });
+    });
+    lightbox.addEventListener("click", function (event) {
+      if (event.target === lightbox) lightbox.close();
+    });
+  }
 })();
