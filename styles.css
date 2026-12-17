@@ -1732,3 +1732,56 @@ address {
     height: 11.5rem;
   }
 }
+
+/* Whole-person brand statement */
+.brand-statement {
+  margin-top: 1.15rem;
+  max-width: 38rem;
+  font-family: var(--serif);
+  font-size: clamp(1.2rem, 2vw, 1.45rem);
+  line-height: 1.45;
+  color: var(--ink);
+}
+.hero .brand-statement + .hero-sub {
+  margin-top: 0.85rem;
+  font-size: 1.02rem;
+}
+.brand-statement-about {
+  margin: 0.9rem 0 1.1rem;
+  padding-left: 1.1rem;
+  border-left: 2px solid var(--terra);
+}
+
+/* Homepage testimonials */
+.home-testimonials {
+  background: var(--paper);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.client-words {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.client-words li {
+  padding: 0.35rem 0.95rem;
+  border: 1px solid var(--sage);
+  border-radius: 999px;
+  background: var(--sand);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1rem;
+}
+.testimonial-card mark {
+  background: rgba(200, 125, 101, 0.18);
+  color: inherit;
+  padding: 0 0.15em;
+  border-radius: 0.2em;
+}
+.home-testimonials .testimonial-cta {
+  margin-top: 2rem;
+}
